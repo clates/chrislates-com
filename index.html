@@ -3,29 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chris Lates</title>
-  <meta name="description" content="Chris Lates builds stuff. Web apps, tools, and game mods.">
-  <meta property="og:title" content="Chris Lates">
-  <meta property="og:description" content="I build stuff. Here's some of it.">
-  <meta property="og:image" content="https://chrislates.com/img/d2-rolls.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f4e'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='700' text-anchor='middle' fill='white'%3Ec%3C/text%3E%3C/svg%3E">
+  <title>Chris Lates · Staff Software Engineer</title>
+  <meta name="description" content="Chris Lates is a staff-level software engineer. Contract work through Lates Software LLC for TimelyBill, the NBA and Walmart.">
+  <meta property="og:title" content="Chris Lates · Staff Software Engineer">
+  <meta property="og:description" content="Staff-level software engineer. Contract work through Lates Software LLC.">
+  <meta property="og:image" content="https://chrislates.com/img/otterotter.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="brand/lates-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand/apple-touch-icon-180.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>Hey, I'm Chris.</h1>
-      <p class="bio">I build stuff: web apps, little tools, the occasional game mod. Most of it starts as something I wanted and couldn't find. Be good, do good, go Bills.</p>
-      <ul class="links">
-        <li><a href="https://github.com/clates">GitHub</a></li>
-        <li><a href="mailto:hello@chrislates.com">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/christopher-lates/">LinkedIn</a></li>
+  <nav class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Chris Lates, home">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="brand-name">CHRIS LATES</span>
+      </a>
+      <ul class="nav">
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a class="nav-cta" href="mailto:work@chrislates.com">Contact</a></li>
       </ul>
-    </header>
+    </div>
+  </nav>
 
-    <main>
-      <h2>Things I've built</h2>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Staff Software Engineer</p>
+      <h1>I design and ship software that holds up in production.</h1>
+      <p class="lead">I'm Chris Lates. I've built systems for teams at the NBA and Walmart, and I take on contract work through my company, Lates Software LLC. I'm open to Staff and Senior Staff engineering roles.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:work@chrislates.com">work@chrislates.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/christopher-lates/">LinkedIn</a>
+        <a class="btn" href="https://github.com/clates">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="clients" class="clients">
+    <div class="wrap clients-inner">
+      <p class="label">Clients · via Lates Software LLC</p>
+      <ul class="client-list">
+        <li>NBA</li>
+        <li>Walmart</li>
+        <li>TimelyBill</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="work">
+      <h2 class="label">Selected work</h2>
       <ul class="grid">
+        <li>
+          <a class="card" href="https://homeschool.chrislates.com">
+            <img class="shot" src="img/otterotter.png" alt="A week of OtterOtter worksheets, Monday through Friday, on decimals and money" loading="lazy">
+            <div class="body">
+              <h3>OtterOtter</h3>
+              <p>An agentic curriculum-building platform. Agents turn learning standards into weekly lesson plans and printable worksheets.</p>
+              <p class="tags">Python · FastAPI · Next.js · LLM agents · live</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="https://clates.github.io/dividend-analysis/">
+            <img class="shot" src="img/dividend.png" alt="Dividend Analysis Reports dashboard listing backtested strategies" loading="lazy">
+            <div class="body">
+              <h3>Dividend Capture Lab</h3>
+              <p>Backtests dividend strategies against 10 years of S&amp;P 500 data. A Dockerized service paper trades the winner and posts signals to Discord.</p>
+              <p class="tags">Python · Docker · live</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="https://taletrail.org">
+            <img class="shot" src="img/lfl-booktracker.png" alt="TaleTrail landing page: add to this book's story" loading="lazy">
+            <div class="body">
+              <h3>TaleTrail</h3>
+              <p>Log where you find books at little free libraries and follow each book's trail between them.</p>
+              <p class="tags">TypeScript · live</p>
+            </div>
+          </a>
+        </li>
         <li>
           <a class="card" href="https://boggle.chrislates.com">
             <img class="shot" src="img/boggle-together.png" alt="Boggle Together home screen with a Start a room button and a room code box" loading="lazy">
@@ -37,90 +97,69 @@
           </a>
         </li>
         <li>
-          <a class="card" href="https://clates.github.io/d2-rolls/">
-            <img class="shot" src="img/d2-rolls.png" alt="D2R Rolls search results for “37 fire res” with roll ranges highlighted" loading="lazy">
-            <div class="body">
-              <h3>D2R Rolls</h3>
-              <p>Fuzzy search for Diablo II: Resurrected items that shows every roll range. Type <code>37 fire res</code> and it finds what can roll it.</p>
-              <p class="tags">TypeScript · live</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://github.com/clates/d2-compendium">
-            <img class="shot" src="img/d2-compendium.png" alt="D2 Codex README showing page counts for uniques, sets, runewords and skills" loading="lazy">
-            <div class="body">
-              <h3>D2 Codex</h3>
-              <p>A Diablo II: Resurrected reference in plain Markdown. 400+ uniques, runewords, skills and drops, generated from the game's own data tables.</p>
-              <p class="tags">JavaScript · Markdown</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://github.com/clates/d2rloader-grail-tab">
-            <img class="shot" src="img/grail-tab.webp" alt="D2R shared stash with a labeled slot for every set item" loading="lazy">
-            <div class="body">
-              <h3>Grail Tab</h3>
-              <p>A D2RLoader plugin: stash tabs with a home slot for every unique and set item, Ctrl+click filing, and a one-click jump to your grail.</p>
-              <p class="tags">C++ · game mod</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://github.com/clates/d2rloader-quick-new-game">
-            <div class="shot placeholder" role="img" aria-label="Quick New Game, a D2RLoader plugin">save &amp; exit → rejoin &lt; 1s</div>
-            <div class="body">
-              <h3>Quick New Game</h3>
-              <p>Another D2RLoader plugin. One key to save and exit, then rejoin the same character and difficulty in under a second.</p>
-              <p class="tags">C++ · game mod</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://github.com/clates/agentic-curriculum">
-            <img class="shot" src="img/agentic-curriculum.png" alt="A generated decimals worksheet" loading="lazy">
-            <div class="body">
-              <h3>Agentic Curriculum</h3>
-              <p>Generates weekly homeschool lesson plans and printable worksheets from curriculum standards.</p>
-              <p class="tags">Python · FastAPI · Next.js</p>
-            </div>
-          </a>
-        </li>
-        <li>
           <a class="card" href="https://clates.github.io/v-sol-explorer/">
             <img class="shot" src="img/v-sol-explorer.png" alt="Virginia SOL Navigator showing standards marked mastered, needs work and not started" loading="lazy">
             <div class="body">
               <h3>Virginia SOL Explorer</h3>
-              <p>Track a kid's progress through the Virginia Standards of Learning. Built for homeschool parents.</p>
-              <p class="tags">TypeScript · live</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://clates.github.io/dividend-analysis/">
-            <img class="shot" src="img/dividend.png" alt="Dividend Analysis Reports dashboard listing backtested strategies" loading="lazy">
-            <div class="body">
-              <h3>Dividend Capture Lab</h3>
-              <p>Backtests dividend strategies against 10 years of S&amp;P 500 data, then a Dockerized notifier paper trades the winner and posts signals to Discord.</p>
-              <p class="tags">Python · Docker · live</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="https://taletrail.org">
-            <img class="shot" src="img/lfl-booktracker.png" alt="TaleTrail landing page: add to this book's story" loading="lazy">
-            <div class="body">
-              <h3>TaleTrail</h3>
-              <p>Log where you find books at little free libraries and see where they've been.</p>
+              <p>Tracks a student's progress through the Virginia Standards of Learning. Built for homeschool parents.</p>
               <p class="tags">TypeScript · live</p>
             </div>
           </a>
         </li>
       </ul>
-      <p class="more">There's more on <a href="https://github.com/clates">GitHub</a>.</p>
-    </main>
+    </section>
 
-    <footer>© 2026 Chris Lates</footer>
-  </div>
+    <section class="fun">
+      <h2 class="label">For fun</h2>
+      <p class="section-note">Tools and C++ plugins for Diablo II: Resurrected, mostly built by reading the game's data tables and memory.</p>
+      <ul class="mini-grid">
+        <li>
+          <a class="mini" href="https://clates.github.io/d2-rolls/">
+            <h3>D2R Rolls</h3>
+            <p>Fuzzy search that shows every roll range. Type <code>37 fire res</code> and see what can roll it.</p>
+            <p class="tags">TypeScript · live</p>
+          </a>
+        </li>
+        <li>
+          <a class="mini" href="https://github.com/clates/d2-compendium">
+            <h3>D2 Codex</h3>
+            <p>400+ uniques, runewords, skills and drops as plain Markdown, generated from the game's data tables.</p>
+            <p class="tags">JavaScript · Markdown</p>
+          </a>
+        </li>
+        <li>
+          <a class="mini" href="https://github.com/clates/d2rloader-grail-tab">
+            <h3>Grail Tab</h3>
+            <p>Stash tabs with a home slot for every unique and set item, plus Ctrl+click filing.</p>
+            <p class="tags">C++ · game mod</p>
+          </a>
+        </li>
+        <li>
+          <a class="mini" href="https://github.com/clates/d2rloader-quick-new-game">
+            <h3>Quick New Game</h3>
+            <p>One key to save, exit and rejoin the same character and difficulty in under a second.</p>
+            <p class="tags">C++ · game mod</p>
+          </a>
+        </li>
+      </ul>
+      <p class="more">There's more on <a href="https://github.com/clates">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <section class="contact">
+    <div class="wrap">
+      <p class="label">Get in touch</p>
+      <h2>Hiring for a Staff role, or have a project in mind?</h2>
+      <p>Email is the best way to reach me. I usually reply within a couple of days.</p>
+      <a class="btn btn-light" href="mailto:work@chrislates.com">work@chrislates.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <img class="footer-logo" src="brand/lates-logo-primary.svg" alt="Lates Software LLC" width="160">
+      <p>© 2026 Lates Software LLC · Be good, do good, go Bills.</p>
+    </div>
+  </footer>
 </body>
 </html>
